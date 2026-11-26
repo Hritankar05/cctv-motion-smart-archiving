@@ -1,0 +1,10 @@
+# Runtime and analysis dependencies. Use a separate virtual environment.
+torch
+torchvision
+opencv-python
+numpy
+pandas
+scikit-learn
+tqdm
+matplotlib
+seaborn
