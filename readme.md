@@ -165,13 +165,6 @@ Original footage, generated logs, caches, and weights are excluded from the repo
 | `docs/assets/` | Cover and result figures displayed in this README |
 | `docs/results.md` | Metric provenance, limitations, and next experiments |
 
-## Next steps
-
-- Align boundary weights with the label generator, then retrain and reevaluate.
-- Reconcile contour thresholds, box merging, and temporal spacing across pipelines.
-- Evaluate against direct MSE thresholds and independent annotations across more recordings.
-- Publish paired storage measurements, quality comparisons, and sustained processing speed.
-- Bound encoding-worker concurrency and validate archive timing and shutdown behavior.
 
 ## Author and acknowledgments
 
